@@ -3,6 +3,8 @@ Kernel build project to root zfold 8
 # Chris Worland
 **Owner · Military Veteran · Android Root & Kernel Researcher**
 
+> Building, testing, and documenting practical Android kernel and root solutions for the Galaxy Z Fold 8.
+
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -46,6 +48,13 @@ Military veteran turned low-level Android tinkerer and security researcher. I fo
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Chris Worland's GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
+
+---
+
+### `~/screenshots`
+
+![273.jpg](https://github.com/user-attachments/assets/a409d18c-24be-4623-9998-9f04017fdec0)
+![271.jpg](https://github.com/user-attachments/assets/2507f84b-beb9-448c-acc6-321c004be478)
 
 ---
 
